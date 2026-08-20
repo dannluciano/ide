@@ -44,6 +44,7 @@ jupyterlab-geojson = "*"
 
 setup_kernel = { cmd = """
 pixi install \
+--platform emscripten-wasm32 \
 -e c \
 -e python \
 -e sql \
