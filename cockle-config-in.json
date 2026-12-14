@@ -1,7 +1,6 @@
 {
   "packages": {
     "git2cpp": {},
-    "lua": {},
     "nano": {},
     "tree": {},
     "vim": {}
